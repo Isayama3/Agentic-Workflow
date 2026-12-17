@@ -1,0 +1,328 @@
+<mxfile host="app.diagrams.net" modified="2026-12-17T19:35:00.000Z" agent="Antigravity" version="24.7.0" type="device">
+  <diagram id="multi-agent-feature-workflow" name="Multi-Agent Project &amp; Feature Workflow">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1060" pageHeight="1280" background="#0D1017" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Outer Frame -->
+        <mxCell id="frame" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F121A;strokeColor=#252B3B;strokeWidth=2;arcSize=3;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1000" height="1235" as="geometry" />
+        </mxCell>
+
+        <!-- Header -->
+        <mxCell id="header" value="&lt;span style=&quot;font-size:21px;font-weight:800;color:#F8FAFC;letter-spacing:0.5px;&quot;&gt;Multi-Agent&lt;/span&gt; &lt;span style=&quot;font-size:20px;font-weight:400;color:#94A3B8;&quot;&gt;Project &amp;amp; Feature Workflow&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="230" y="34" width="600" height="36" as="geometry" />
+        </mxCell>
+
+        <!-- Top Pill: Project Idea / Feature Brief -->
+        <mxCell id="brief" value="&lt;b style=&quot;color:#F8FAFC;font-size:13px;&quot;&gt;New Project Idea / Feature Milestone&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#171C28;strokeColor=#475569;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="375" y="82" width="310" height="36" as="geometry" />
+        </mxCell>
+
+        <!-- Prep Row: Universal Entry Layer -->
+        <mxCell id="prep_rules" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Always-On Rules&lt;/b&gt; &lt;span style=&quot;font-size:10px;color:#F59E0B;font-weight:700;&quot;&gt;· UNIVERSAL&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#CBD5E1;&quot;&gt;CLAUDE.md ⇄ AGENTS.md ⇄ GEMINI.md · DESIGN_RULES.md&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#161A24;strokeColor=#92400E;strokeWidth=1.5;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="115" y="144" width="390" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="prep_skill" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Orchestrator Skills&lt;/b&gt; &lt;span style=&quot;font-size:10px;color:#C084FC;font-weight:700;&quot;&gt;· ON-DEMAND&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#CBD5E1;&quot;&gt;project-planning (Greenfield) · feature-workflow (Milestones)&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#161A24;strokeColor=#6B21A8;strokeWidth=1.5;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="144" width="390" height="64" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Brief -> Entry Layer -->
+        <mxCell id="e_b_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#64748B;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="brief" target="prep_rules">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="130" />
+              <mxPoint x="310" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_b_s" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#64748B;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="brief" target="prep_skill">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="530" y="130" />
+              <mxPoint x="750" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== LEFT COLUMN: 17 SKILLS (5 PACKS) ==================== -->
+        <mxCell id="lbl_skills" value="&lt;span style=&quot;font-size:10px;font-weight:700;color:#94A3B8;letter-spacing:1.1px;&quot;&gt;17 SKILLS · 4 AI TOOLS&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:9px;color:#64748B;&quot;&gt;Antigravity · Codex · Claude · Cursor&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="55" y="236" width="215" height="32" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sk_plan" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#2DD4BF;font-size:11px;&quot;&gt;01&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Planning &amp;amp; Flow&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;project-planning · feature-workflow&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#151923;strokeColor=#334155;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="276" width="215" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="sk_be" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F59E0B;font-size:11px;&quot;&gt;02&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Backend (Laravel)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;laravel · filament · octane · scramble&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#151923;strokeColor=#334155;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="344" width="215" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="sk_ops" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F59E0B;font-size:11px;&quot;&gt;03&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Debug &amp;amp; Deploy&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;telescope · cloud · infer-conventions&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#151923;strokeColor=#334155;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="412" width="215" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="sk_fe" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#C084FC;font-size:11px;&quot;&gt;04&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Frontend &amp;amp; UI Craft&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;react · tailwind · frontend · emil · mobile&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#151923;strokeColor=#334155;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="480" width="215" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="sk_qa" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#34D399;font-size:11px;&quot;&gt;05&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Testing &amp;amp; QA&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;testing-best-practices · webapp-testing&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#151923;strokeColor=#334155;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="548" width="215" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== RIGHT COLUMN: HARD SAFETY HOOKS ==================== -->
+        <mxCell id="lbl_hooks" value="&lt;span style=&quot;font-size:10px;font-weight:700;color:#F87171;letter-spacing:1.1px;&quot;&gt;HARD HOOKS · PreToolUse&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="785" y="236" width="220" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_hooks_sub" value="&lt;span style=&quot;font-size:10px;color:#94A3B8;&quot;&gt;safety-guard.py (hooks.json + settings.json)&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="785" y="253" width="225" height="16" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_db" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F87171;font-size:10px;&quot;&gt;DENY&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;DB Safety&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;migrate:fresh · db:wipe · DROP&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#20151A;strokeColor=#991B1B;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="785" y="276" width="220" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="h_git" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F87171;font-size:10px;&quot;&gt;DENY&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Git Hygiene&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;reset · clean · stash · restore&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#20151A;strokeColor=#991B1B;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="785" y="344" width="220" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="h_env" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F87171;font-size:10px;&quot;&gt;DENY&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Secrets (.env)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;Blocks reading/printing .env&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#20151A;strokeColor=#991B1B;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="785" y="412" width="220" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="h_test" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F87171;font-size:10px;&quot;&gt;DENY&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Full Test Suite&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;Blocks unscoped artisan/flutter test&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#20151A;strokeColor=#991B1B;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="785" y="480" width="220" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="h_rel" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;color:#F59E0B;font-size:10px;&quot;&gt;ASK&lt;/b&gt; &amp;nbsp;&lt;b style=&quot;color:#F8FAFC;font-size:12px;&quot;&gt;Release Gate&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;color:#94A3B8;font-size:10px;&quot;&gt;Gates git commit &amp;amp; git push&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=18;fillColor=#1F1B14;strokeColor=#B45309;strokeWidth=1.2;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="785" y="548" width="220" height="54" as="geometry" />
+        </mxCell>
+
+        <!-- ==================== CENTER SPINE ==================== -->
+
+        <!-- Phase 1: Feature Planner Subagent -->
+        <mxCell id="p1_planner" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;span style=&quot;font-size:10px;font-weight:700;color:#2DD4BF;letter-spacing:0.8px;&quot;&gt;PHASE 1 · SUBAGENT (READ-ONLY)&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#F8FAFC;&quot;&gt;Discovery &amp;amp; Planning&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#94A3B8;&quot;&gt;feature-planner.md · PROJECT_MAP + LESSONS.md → Plan&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#122026;strokeColor=#0D9488;strokeWidth=2;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="335" y="248" width="390" height="72" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Entry Layer -> Phase 1 -->
+        <mxCell id="e_r_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F59E0B;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="prep_rules" target="p1_planner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="226" />
+              <mxPoint x="460" y="226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_s_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#C084FC;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="prep_skill" target="p1_planner">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="226" />
+              <mxPoint x="600" y="226" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Approval Gate Pill -->
+        <mxCell id="gate_approve" value="&lt;b style=&quot;font-size:11px;color:#F59E0B;&quot;&gt;APPROVAL GATE&lt;/b&gt; &lt;span style=&quot;font-size:11px;color:#F8FAFC;&quot;&gt;· Wait for user OK before coding&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1E1A14;strokeColor=#D97706;strokeWidth=1.6;" vertex="1" parent="1">
+          <mxGeometry x="365" y="340" width="330" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="e_p1_gate" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#2DD4BF;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="p1_planner" target="gate_approve">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 2: Scoped Build -->
+        <mxCell id="p2_build" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#141A29;strokeColor=#3B82F6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="335" y="394" width="390" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_build_hdr" value="&lt;span style=&quot;font-size:10px;font-weight:700;color:#60A5FA;letter-spacing:0.8px;&quot;&gt;PHASE 2 · BRANCH feat/* + SCOPED BUILD&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:15px;color:#F8FAFC;&quot;&gt;Scoped Build&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="350" y="400" width="360" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_logic" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;color:#F59E0B;font-size:11px;&quot;&gt;LOGIC &amp;amp; API&lt;/b&gt; &lt;span style=&quot;color:#CBD5E1;font-size:11px;&quot;&gt;· Clean Architecture · Backward-compat&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=24;fillColor=#1C1F2B;strokeColor=#78350F;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="355" y="444" width="350" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_ui" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;color:#C084FC;font-size:11px;&quot;&gt;UI &amp;amp; TOKENS&lt;/b&gt; &lt;span style=&quot;color:#CBD5E1;font-size:11px;&quot;&gt;· DESIGN_RULES · Tokens · RTL/A11y&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=24;fillColor=#1C1F2B;strokeColor=#581C87;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="355" y="490" width="350" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e_gate_p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#D97706;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="gate_approve" target="p2_build">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 3: Verify & Independent Review -->
+        <mxCell id="p3_verify" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=10;fillColor=#171629;strokeColor=#8B5CF6;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="335" y="572" width="390" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_verify_hdr" value="&lt;span style=&quot;font-size:10px;font-weight:700;color:#C084FC;letter-spacing:0.8px;&quot;&gt;PHASE 3 · TARGETED VERIFY + INDEPENDENT REVIEW&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:15px;color:#F8FAFC;&quot;&gt;Verify &amp;amp; Review&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="350" y="578" width="360" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_tests" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;color:#2DD4BF;font-size:11px;&quot;&gt;TESTS &amp;amp; LINT&lt;/b&gt; &lt;span style=&quot;color:#CBD5E1;font-size:11px;&quot;&gt;· Targeted only (changed files · log file)&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=24;fillColor=#1D1B30;strokeColor=#0F766E;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="355" y="622" width="350" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_code_rev" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;color:#F59E0B;font-size:11px;&quot;&gt;CODE REVIEWER&lt;/b&gt; &lt;span style=&quot;color:#CBD5E1;font-size:11px;&quot;&gt;· Subagent (code-reviewer.md · P0–P3)&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=24;fillColor=#1D1B30;strokeColor=#92400E;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="355" y="666" width="350" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_ui_rev" value="&lt;div style=&quot;text-align:left;padding-left:6px;&quot;&gt;&lt;b style=&quot;color:#C084FC;font-size:11px;&quot;&gt;VISUAL &amp;amp; E2E&lt;/b&gt; &lt;span style=&quot;color:#CBD5E1;font-size:11px;&quot;&gt;· 1440px + 390px · ui-reviewer.md · _test DB&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=24;fillColor=#1D1B30;strokeColor=#6B21A8;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="355" y="710" width="350" height="36" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e_p2_p3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#60A5FA;strokeWidth=2;endArrow=classic;" edge="1" parent="1" source="p2_build" target="p3_verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Side Bus Connectors -->
+        <mxCell id="e_skills_rail" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#475569;strokeWidth=1.2;endArrow=none;" edge="1" parent="1" source="sk_plan" target="sk_qa">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="298" y="303" />
+              <mxPoint x="298" y="575" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_skills_build" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F59E0B;strokeWidth=1.6;endArrow=classic;" edge="1" parent="1" source="sk_ops" target="p2_build">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="298" y="439" />
+              <mxPoint x="298" y="468" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_skills_ver" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#34D399;strokeWidth=1.4;endArrow=classic;" edge="1" parent="1" source="sk_qa" target="p3_verify">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="298" y="575" />
+              <mxPoint x="298" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="e_hooks_rail" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#991B1B;strokeWidth=1.2;endArrow=none;" edge="1" parent="1" source="h_db" target="h_rel">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="756" y="303" />
+              <mxPoint x="756" y="575" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_hooks_build" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F87171;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="h_env" target="p2_build">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="756" y="439" />
+              <mxPoint x="756" y="468" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_hooks_ver" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F87171;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="h_test" target="p3_verify">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="756" y="507" />
+              <mxPoint x="756" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== PASS / FAIL SPLIT ==================== -->
+        <mxCell id="p4_docs" value="&lt;div style=&quot;text-align:left;padding-left:8px;&quot;&gt;&lt;span style=&quot;font-size:10px;font-weight:700;color:#34D399;letter-spacing:0.6px;&quot;&gt;PHASE 4 · SUBAGENT (docs-checker.md)&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Docs Sync &amp;amp; Verification&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#CBD5E1;&quot;&gt;Update &amp;amp; verify docs/agents/PROJECT_MAP.md · ROADMAP.md&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#112220;strokeColor=#059669;strokeWidth=1.8;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="812" width="385" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="box_fail" value="&lt;div style=&quot;text-align:left;padding-left:8px;&quot;&gt;&lt;span style=&quot;font-size:10px;font-weight:700;color:#F87171;letter-spacing:0.6px;&quot;&gt;ITERATION LOOP&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Fix &amp;amp; Re-verify&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#CBD5E1;&quot;&gt;Resolve P0/P1 review findings, test or UI defects&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#23151A;strokeColor=#DC2626;strokeWidth=1.8;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="555" y="812" width="385" height="78" as="geometry" />
+        </mxCell>
+
+        <!-- Arrows: Phase 3 -> PASS / FAIL -->
+        <mxCell id="e_p3_pass" value="PASS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#34D399;strokeWidth=2;endArrow=classic;fontSize=10;fontStyle=1;fontColor=#34D399;labelBackgroundColor=#0F121A;" edge="1" parent="1" source="p3_verify" target="p4_docs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="786" />
+              <mxPoint x="312" y="786" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_p3_fail" value="FAIL" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F87171;strokeWidth=2;endArrow=classic;fontSize=10;fontStyle=1;fontColor=#F87171;labelBackgroundColor=#0F121A;" edge="1" parent="1" source="p3_verify" target="box_fail">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="786" />
+              <mxPoint x="747" y="786" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Loopback: Fix -> Build -->
+        <mxCell id="e_fail_loop" value="Iterate" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#F87171;strokeWidth=1.5;dashed=1;endArrow=classic;fontSize=10;fontColor=#F87171;labelBackgroundColor=#0F121A;" edge="1" parent="1" source="box_fail" target="p2_build">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="851" />
+              <mxPoint x="980" y="685" />
+              <mxPoint x="742" y="685" />
+              <mxPoint x="742" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== PHASE 5: COMPLETION REPORT BAR ==================== -->
+        <mxCell id="p5_bar" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#141B2B;strokeColor=#3B82F6;strokeWidth=1.8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="932" width="820" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_left" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;span style=&quot;font-size:10px;font-weight:700;color:#60A5FA;letter-spacing:0.6px;&quot;&gt;PHASE 5 · COMPLETION REPORT &amp;amp; LESSONS&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:14px;color:#F8FAFC;&quot;&gt;Summary + LESSONS.md&lt;/b&gt; &lt;span style=&quot;font-size:11px;color:#93C5FD;&quot;&gt;· Checkpoint Commit · Exit codes · No full suite&lt;/span&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="144" y="942" width="495" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_div" value="" style="line;strokeWidth=1;direction=south;html=1;strokeColor=#2D3A54;" vertex="1" parent="1">
+          <mxGeometry x="650" y="944" width="10" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p5_right" value="&lt;div style=&quot;text-align:left;&quot;&gt;&lt;b style=&quot;font-size:12px;color:#34D399;&quot;&gt;Verdicts Required&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#CBD5E1;&quot;&gt;code-reviewer: PASS · docs-checker: PASS&lt;/span&gt;&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="674" y="942" width="250" height="54" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e_p4_p5" value="PASS" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#34D399;strokeWidth=2;endArrow=classic;fontSize=10;fontStyle=1;fontColor=#34D399;labelBackgroundColor=#0F121A;" edge="1" parent="1" source="p4_docs" target="p5_bar">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="312" y="910" />
+              <mxPoint x="312" y="910" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ==================== BOTTOM RELEASE ROW ==================== -->
+        <mxCell id="rel_1" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Scoped Diff&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#2DD4BF;&quot;&gt;Only task folders modified&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#141A24;strokeColor=#334155;strokeWidth=1.5;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1068" width="240" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_2" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Optional Full Suite&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#C084FC;&quot;&gt;Only if user explicitly asks&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#141A24;strokeColor=#334155;strokeWidth=1.5;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="410" y="1068" width="240" height="72" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_approval" value="&lt;span style=&quot;font-size:10px;font-weight:700;color:#F59E0B;letter-spacing:1px;&quot;&gt;HOOK ENFORCED · APPROVAL REQUIRED&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="690" y="1042" width="260" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="rel_3" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;b style=&quot;font-size:13px;color:#F8FAFC;&quot;&gt;Commit / Push / Release&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:11px;color:#F59E0B;&quot;&gt;Gated by safety-guard.py · User ask only&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=16;fillColor=#1D1916;strokeColor=#D97706;strokeWidth=1.8;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="700" y="1068" width="240" height="72" as="geometry" />
+        </mxCell>
+
+        <mxCell id="e_p5_r1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#64748B;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="p5_bar" target="rel_1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="1036" />
+              <mxPoint x="240" y="1036" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_r1_r2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#64748B;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="rel_1" target="rel_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_r2_r3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;strokeColor=#D97706;strokeWidth=1.5;endArrow=classic;" edge="1" parent="1" source="rel_2" target="rel_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Self-Improving Lessons Loop: Phase 5 -> Phase 1 -->
+        <mxCell id="e_lessons_loop" value="LESSONS.md Loop" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeColor=#2DD4BF;strokeWidth=1.4;dashed=1;endArrow=classic;fontSize=10;fontStyle=1;fontColor=#2DD4BF;labelBackgroundColor=#0F121A;" edge="1" parent="1" source="p5_bar" target="p1_planner">
+          <mxGeometry x="0.62" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="42" y="969" />
+              <mxPoint x="42" y="222" />
+              <mxPoint x="410" y="222" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Footer -->
+        <mxCell id="footer" value="&lt;span style=&quot;font-size:11px;color:#64748B;&quot;&gt;Universal Source of Truth: CLAUDE.md (⇄ AGENTS.md, GEMINI.md) + .agents/ · Symlinked to .claude/, .codex/, .cursor/&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="90" y="1186" width="880" height="24" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
