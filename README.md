@@ -14,24 +14,9 @@ It bundles:
 
 ## Visual Architecture
 
-Open [`docs/multi-agent-workflow.drawio`](./docs/multi-agent-workflow.drawio) in [diagrams.net](https://app.diagrams.net) or the VS Code Draw.io extension for the full architecture diagram.
+![Multi-Agent Project & Feature Workflow](./docs/multi-agent-workflow.jpg)
 
-```mermaid
-flowchart TD
-    Brief(["New Project Idea / Feature Milestone"]) --> Rules["Always-On Rules\nCLAUDE.md ⇄ AGENTS.md ⇄ GEMINI.md"]
-    Brief --> Skills["Orchestrator Skills\nproject-planning · feature-workflow"]
-    Rules --> P1["Phase 1: Discovery & Planning\nfeature-planner.md (read-only)"]
-    Skills --> P1
-    P1 --> Gate(["APPROVAL GATE · User OK"])
-    Gate --> P2["Phase 2: Scoped Build\nfeat/* branch · Logic + UI Tokens"]
-    P2 --> P3["Phase 3: Verify & Review\nTargeted Tests · code-reviewer · Visual Audit"]
-    P3 -->|PASS| P4["Phase 4: Docs Sync\ndocs-checker.md · PROJECT_MAP · ROADMAP"]
-    P3 -->|FAIL| Fix["Fix & Re-verify"]
-    Fix -.-> P2
-    P4 -->|PASS| P5["Phase 5: Report + LESSONS.md\nCheckpoint Commit Proposal"]
-    P5 -.->|LESSONS.md Loop| P1
-    P5 --> Rel["Scoped Diff → Optional Full Suite → Gated Commit/Push"]
-```
+Source diagram: [`docs/multi-agent-workflow.drawio`](./docs/multi-agent-workflow.drawio) (editable in [diagrams.net](https://app.diagrams.net) or the VS Code Draw.io extension).
 
 ---
 
